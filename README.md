@@ -1,8 +1,31 @@
 # Multi-Agent Orchestrator
 
-> 用自然语言描述问题，AI 自动调度多个专家帮你解决。
+**用自然语言描述问题，AI 自动调度多个专家帮你写代码。**
 
-支持 [Claude Code](#1-claude-code) / [Cursor](#2-cursor) / [Codex](#3-codex-openai) 三大平台。
+Claude Code / Cursor / Codex 三大平台全支持。
+
+---
+
+## 30 秒上手
+
+**Claude Code 用户：**
+```bash
+/plugin install github:Kaysen1233456/multi-agent-orchestrator
+```
+然后直接说人话："模型训练效果不好" → 系统自动分析、设计、实现、验证。
+
+**Cursor 用户：**
+```bash
+# 在你的项目目录执行
+curl -o .cursorrules https://raw.githubusercontent.com/Kaysen1233456/multi-agent-orchestrator/main/rules/cursor/.cursorrules
+```
+重启 Cursor，直接对话即可。
+
+**Codex 用户：**
+```bash
+# 在你的项目目录执行
+curl -o codex.md https://raw.githubusercontent.com/Kaysen1233456/multi-agent-orchestrator/main/rules/codex/codex.md
+```
 
 ---
 
@@ -55,54 +78,11 @@
 
 ---
 
-## 安装
-
-### 1. Claude Code
-
-```bash
-# 从 GitHub 安装
-/plugin install github:your-username/multi-agent-orchestrator
-
-# 或者下载到本地后安装
-git clone https://github.com/your-username/multi-agent-orchestrator.git
-/plugin install ./multi-agent-orchestrator
-```
-
-安装后直接用自然语言对话即可，系统会自动调度专家。
-
-### 2. Cursor
-
-把配置文件复制到你的项目根目录：
-
-```bash
-# 方法一：复制文件
-cp rules/cursor/.cursorrules /你的项目路径/
-
-# 方法二：软链接（推荐，更新时自动同步）
-ln -s /本仓库路径/rules/cursor/.cursorrules /你的项目路径/.cursorrules
-```
-
-然后重启 Cursor，配置自动生效。
-
-### 3. Codex (OpenAI)
-
-把配置文件复制到你的项目根目录：
-
-```bash
-# 方法一：复制文件
-cp rules/codex/codex.md /你的项目路径/
-
-# 方法二：软链接
-ln -s /本仓库路径/rules/codex/codex.md /你的项目路径/codex.md
-```
-
----
-
 ## 使用方式
 
 ### Claude Code（自动模式）
 
-直接用自然语言描述问题，编排器自动调度：
+安装后直接用自然语言描述问题，编排器自动调度：
 
 ```
 "模型训练效果不好，帮我分析原因"
@@ -111,12 +91,6 @@ ln -s /本仓库路径/rules/codex/codex.md /你的项目路径/codex.md
 "这段代码有 bug，帮我修一下"
 "审查一下我刚改的代码"
 ```
-
-系统会自动：
-1. 分析你的问题属于什么类型
-2. 选择合适的专家组合
-3. 按最优顺序执行
-4. 汇总结果并汇报
 
 ### Cursor / Codex（手动切换模式）
 
@@ -221,7 +195,7 @@ multi-agent-orchestrator/
 │   └── codex/codex.md            ← Codex 配置文件
 │
 ├── .claude-plugin/plugin.json    ← Claude Code 插件清单
-└── README.md                     ← 你正在看的文件
+└── README.md
 ```
 
 ---
