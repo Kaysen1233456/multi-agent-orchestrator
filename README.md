@@ -4,6 +4,8 @@
 
 Claude Code / Cursor / Codex 三大平台全支持。
 
+**[下载最新版 v1.0.0](https://github.com/Kaysen1233456/multi-agent-orchestrator/releases/download/v1.0.0/multi-agent-orchestrator-v1.0.0.zip)**
+
 ---
 
 ## 30 秒上手
