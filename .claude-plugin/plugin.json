@@ -1,0 +1,10 @@
+{
+  "name": "multi-agent-orchestrator",
+  "version": "1.0.0",
+  "description": "Multi-agent orchestration system for Claude Code. Automatically dispatches specialized subagents to solve complex tasks.",
+  "author": {
+    "name": "zxgu"
+  },
+  "license": "MIT",
+  "keywords": ["multi-agent", "orchestrator", "code-explorer", "code-architect", "code-writer", "code-reviewer"]
+}
